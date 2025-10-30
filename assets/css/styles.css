@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f7f7f7; color: #333; }
+header { background: #004aad; color: white; padding: 12px 18px; }
+header h1 { margin: 0; font-size: 20px; }
+nav a { color: #fde; margin-right: 8px; text-decoration: none; }
+main { padding: 18px; }
+.tabla { width: 100%; border-collapse: collapse; margin-top: 12px; }
+.tabla th, .tabla td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+.tabla th { background: #eee; }
+footer { padding: 12px 18px; color: #666; font-size: 14px; }
